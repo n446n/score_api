@@ -42,7 +42,7 @@ pip install -r requirements.txt
 python -m uvicorn score_api:app --reload
 ```
 
-ブラウザで http://127.0.0.1:8000/docs を開くと、すべての機能を画面から試せます。初回起動時に score.db が自動で作られ、ダミーのデータ25件が登録されます。
+ブラウザで `http://127.0.0.1:8000/docs` を開くと、すべての機能を画面から試せます。初回起動時に score.db が自動で作られ、ダミーのデータ25件が登録されます。
 
 ### 3. テスト
 
